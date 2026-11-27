@@ -1,0 +1,5 @@
+- [x] Briefing e referência Airzen revisados; plano aprovado pelo usuário.
+- [x] Stack e direção visual.
+- [x] Otimizar fotos locais e fontes; implementar landing e metadados.
+- [x] Build, verificação responsiva, conteúdo, CTA e links; entregar preview sem publicar.
+- [x] Revisão veicular: textos, imagens e metadados trocados; Instagram incorreto removido. Validados preview responsivo, telefone, menu e mapa.
